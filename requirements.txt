@@ -3,3 +3,5 @@ pypdf>=6
 reportlab>=4
 pillow>=10
 mcp>=2.3
+google-api-python-client>=2.200
+google-auth-oauthlib>=1.2

@@ -101,7 +101,8 @@ footer{margin-top:28px;font-size:12.5px;color:var(--muted)}
 <li><b>Every value carries its source:</b> page number and the exact text it came from. Code then finds that text on that page; anything it can't find is left out, so a made-up number never reaches the package.</li>
 <li><b>Checks in code, not in the prompt:</b> line maths, room subtotals, the summary page, duplicates, one date of loss across documents, policy period and limits, deductible applied once, photo support and photo dates.</li>
 <li><b>A person decides:</b> the package stays a draft until a reviewer approves it, and approval is refused while blocking issues are open unless the reviewer records why.</li>
-<li><b>MCP server:</b> the same pipeline as tools for Claude Desktop or Claude Code: process a claim folder, list issues, look up any value with its source, approve.</li>
+<li><b>Pulls the claim from where it lives:</b> read-only intake from a Google Drive folder or Gmail attachments. Files are sorted by name or by their first page, and anything unclear or missing is reported for a person.</li>
+<li><b>MCP server:</b> the same pipeline as tools for Claude Desktop or Claude Code: import from Drive or Gmail, process a claim folder, list issues, look up any value with its source, approve.</li>
 </ul></div>
 <footer>Source code and how to run it with your own Claude API key: see the repository README. Offline mode uses a rule-based parser instead of Claude, so it runs without a key; it cannot read the scanned page.</footer>
 </div>

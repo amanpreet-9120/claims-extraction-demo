@@ -20,7 +20,8 @@ every run is scored.
 | **Source every value** | Each value comes back with its page and the exact text it was read from. Code finds that text on that page; anything it can't find is left out of the package. |
 | **Check in code** | Line maths, room subtotals, the summary page, duplicates, one date of loss across documents, policy period and limits, the deductible applied once, photo support and photo dates. |
 | **A person decides** | The package is a draft until a reviewer approves it. Approval is refused while blocking issues are open, unless the reviewer records why. |
-| **Use it from Claude** | An MCP server exposes the same pipeline as tools: process a folder, list issues, look up any value with its source, approve (preview first). |
+| **Pull it from where it lives** | Read-only intake from a Google Drive folder or from Gmail attachments. Files are sorted by name, then by their title or first-page words. Anything unclear, duplicated or missing is reported for a person, not guessed. |
+| **Use it from Claude** | An MCP server exposes the same pipeline as tools: import from Drive or Gmail, process a folder, list issues, look up any value with its source, approve (preview first). |
 
 ## Results on the sample claim
 
@@ -61,6 +62,29 @@ Sign-off:
 .venv/bin/python -m claims approve --by "A. Reviewer" --override --note "Supplement filed"
 ```
 
+### From Google Drive or Gmail
+
+Intake is read-only: it asks only for the `drive.readonly` and `gmail.readonly` scopes.
+
+One-time setup in Google Cloud:
+1. Enable the Drive and Gmail APIs.
+2. Create an OAuth client of type **Desktop app** and download its JSON file.
+3. Point `GOOGLE_OAUTH_CLIENT` at that file.
+
+The first run opens a browser to sign in. The token is kept in `.google_token.json`, which is git-ignored.
+
+```bash
+export GOOGLE_OAUTH_CLIENT=~/client_secret.json
+.venv/bin/python -m claims intake drive --folder "https://drive.google.com/drive/folders/..." --run
+.venv/bin/python -m claims intake gmail --query "subject:CLM-2026-04417 has:attachment" --run --live
+```
+
+Downloads are sorted into `inbox/<name>/claim/` in the layout the pipeline expects, with an `intake.json` saying:
+- what went where, and how it was recognised
+- what a person needs to check, such as a scanned PDF assumed to be the proof of loss, an unsupported file, or a missing document
+
+`--run` processes the claim only when nothing is missing.
+
 ### MCP server
 
 ```bash
@@ -73,7 +97,7 @@ To add it to Claude Code:
 claude mcp add claims -- "$PWD/.venv/bin/python" -m claims mcp
 ```
 
-Tools: `process_claim_folder`, `list_issues`, `get_value`, `approve_package`.
+Tools: `import_from_drive`, `import_from_gmail`, `process_claim_folder`, `list_issues`, `get_value`, `approve_package`.
 
 ## Layout
 
@@ -81,6 +105,7 @@ Tools: `process_claim_folder`, `list_issues`, `get_value`, `approve_package`.
 |---|---|
 | `claims/generate.py` | the sample claim file and its answer key (`sample_claim/answer_key.json`) |
 | `claims/extract.py` | `LiveExtractor` (Claude) and `OfflineExtractor` (text-layer parser), same output shape |
+| `claims/intake.py` | read-only Google Drive and Gmail intake; sorts downloads into a claim folder |
 | `claims/checks.py` | source check, maths, cross-document and photo checks |
 | `claims/package.py` | the carrier-ready package with numbered source footnotes |
 | `claims/evaluate.py` | accuracy against the answer key |
@@ -94,6 +119,7 @@ Tools: `process_claim_folder`, `list_issues`, `get_value`, `approve_package`.
 .venv/bin/python -m unittest discover -s tests -t .
 ```
 
-No test calls the real Claude API. Live mode is tested against a mocked HTTP transport. That checks the requests
+No test calls the real Claude API or a real Google account. Intake is tested against fake Drive and Gmail services
+that answer the same calls the Google client makes, using real-world file names. Live mode is tested against a mocked HTTP transport. That checks the requests
 (model, PDF document blocks, images, JSON schema output) and the pipeline's handling of the answers. It does not
 measure Claude's accuracy; the live run does that.

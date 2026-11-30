@@ -7,6 +7,8 @@ Tools
     process_claim_folder   run extraction + checks on a folder of claim documents
     list_issues            the findings, with their sources
     get_value              look up any extracted value with the page and exact text it came from
+    import_from_drive      download a Google Drive folder (read-only) and sort it into a claim folder
+    import_from_gmail      download the attachments of matching emails (read-only) and sort them the same way
     approve_package        preview by default; only confirm=True records the approval (refused while issues are open
                            unless an override note is given)
 """
@@ -39,6 +41,27 @@ def process_claim_folder(folder: str = "", live: bool = False) -> Dict[str, Any]
     """
     summary = pipeline.run(Path(folder) if folder else pipeline.SAMPLE, live=live)
     return summary | {"package": str(_run_dir(live) / "package.html")}
+
+
+@server.tool()
+def import_from_drive(folder: str, name: str = "") -> Dict[str, Any]:
+    """Download a claim's documents from a Google Drive folder (read-only access) into a local claim folder.
+
+    folder: Drive folder URL or id. Returns what was placed where and anything a person must sort out.
+    Pass the returned claim_folder to process_claim_folder once nothing is missing.
+    """
+    from claims import intake
+    return intake.from_drive(folder, name)
+
+
+@server.tool()
+def import_from_gmail(query: str, name: str = "") -> Dict[str, Any]:
+    """Download the attachments of emails matching a Gmail search (read-only access) into a local claim folder.
+
+    query: Gmail search, e.g. 'subject:CLM-2026-04417 has:attachment'.
+    """
+    from claims import intake
+    return intake.from_gmail(query, name)
 
 
 @server.tool()
