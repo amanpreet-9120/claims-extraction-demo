@@ -1,0 +1,806 @@
+{
+  "mode": "offline",
+  "how": "Offline: rule-based parser of the PDF text layer (no AI). Scanned pages can't be read in this mode.",
+  "documents": {
+    "estimate": {
+      "line_items": [
+        {
+          "no": 1,
+          "room": "Roof",
+          "coverage": "A",
+          "code": "RFG 300S",
+          "description": "Remove 3 tab - 25 yr. - comp. shingle roofing",
+          "qty": 24.33,
+          "unit": "SQ",
+          "unit_price": 62.4,
+          "tax": 60.73,
+          "rcv": 1578.92,
+          "depreciation": 0.0,
+          "acv": 1578.92,
+          "page": 1,
+          "quote": "1  RFG 300S   Remove 3 tab - 25 yr. - comp. shingle roofing           24.33 SQ       62.40    60.73   1,578.92      0.00   1,578.92"
+        },
+        {
+          "no": 2,
+          "room": "Roof",
+          "coverage": "A",
+          "code": "RFG 300",
+          "description": "3 tab - 25 yr. - comp. shingle roofing - w/out felt",
+          "qty": 27.0,
+          "unit": "SQ",
+          "unit_price": 248.9,
+          "tax": 268.81,
+          "rcv": 6989.11,
+          "depreciation": 2795.64,
+          "acv": 4193.47,
+          "page": 1,
+          "quote": "2  RFG 300    3 tab - 25 yr. - comp. shingle roofing - w/out felt     27.00 SQ      248.90   268.81   6,989.11  2,795.64   4,193.47"
+        },
+        {
+          "no": 3,
+          "room": "Roof",
+          "coverage": "A",
+          "code": "RFG FELT15",
+          "description": "Roofing felt - 15 lb.",
+          "qty": 24.33,
+          "unit": "SQ",
+          "unit_price": 31.75,
+          "tax": 30.9,
+          "rcv": 803.38,
+          "depreciation": 321.35,
+          "acv": 482.03,
+          "page": 1,
+          "quote": "3  RFG FELT15 Roofing felt - 15 lb.                                   24.33 SQ       31.75    30.90     803.38    321.35     482.03"
+        },
+        {
+          "no": 4,
+          "room": "Roof",
+          "coverage": "A",
+          "code": "RFG DRIP",
+          "description": "Drip edge",
+          "qty": 212.0,
+          "unit": "LF",
+          "unit_price": 2.94,
+          "tax": 24.93,
+          "rcv": 648.21,
+          "depreciation": 259.28,
+          "acv": 388.93,
+          "page": 1,
+          "quote": "4  RFG DRIP   Drip edge                                              212.00 LF        2.94    24.93     648.21    259.28     388.93"
+        },
+        {
+          "no": 5,
+          "room": "Roof",
+          "coverage": "A",
+          "code": "RFG VENTR",
+          "description": "Ridge vent - aluminum",
+          "qty": 46.0,
+          "unit": "LF",
+          "unit_price": 8.62,
+          "tax": 15.86,
+          "rcv": 412.38,
+          "depreciation": 164.95,
+          "acv": 247.43,
+          "page": 1,
+          "quote": "5  RFG VENTR  Ridge vent - aluminum                                   46.00 LF        8.62    15.86     412.38    164.95     247.43"
+        },
+        {
+          "no": 6,
+          "room": "Roof",
+          "coverage": "A",
+          "code": "RFG FLPIPE",
+          "description": "Flashing - pipe jack",
+          "qty": 3.0,
+          "unit": "EA",
+          "unit_price": 41.2,
+          "tax": 4.94,
+          "rcv": 128.54,
+          "depreciation": 51.42,
+          "acv": 77.12,
+          "page": 1,
+          "quote": "6  RFG FLPIPE Flashing - pipe jack                                     3.00 EA       41.20     4.94     128.54     51.42      77.12"
+        },
+        {
+          "no": 7,
+          "room": "Roof",
+          "coverage": "A",
+          "code": "RFG GUTR",
+          "description": "R&R Gutter / downspout - aluminum - 5 in.",
+          "qty": 128.0,
+          "unit": "LF",
+          "unit_price": 9.86,
+          "tax": 50.48,
+          "rcv": 1312.56,
+          "depreciation": 393.77,
+          "acv": 918.79,
+          "page": 1,
+          "quote": "7  RFG GUTR   R&R Gutter / downspout - aluminum - 5 in.              128.00 LF        9.86    50.48   1,312.56    393.77     918.79"
+        },
+        {
+          "no": 8,
+          "room": "Kitchen",
+          "coverage": "A",
+          "code": "WTR DRYOUT",
+          "description": "Tear out wet drywall, cleanup, bag for disposal",
+          "qty": 412.0,
+          "unit": "SF",
+          "unit_price": 1.86,
+          "tax": 30.65,
+          "rcv": 796.97,
+          "depreciation": 0.0,
+          "acv": 796.97,
+          "page": 2,
+          "quote": "8  WTR DRYOUT Tear out wet drywall, cleanup, bag for disposal        412.00 SF        1.86    30.65     796.97      0.00     796.97"
+        },
+        {
+          "no": 9,
+          "room": "Kitchen",
+          "coverage": "A",
+          "code": "DRY 1/2",
+          "description": "1/2 in. drywall - hung, taped, ready for paint",
+          "qty": 412.0,
+          "unit": "SF",
+          "unit_price": 2.18,
+          "tax": 35.93,
+          "rcv": 1025.09,
+          "depreciation": 0.0,
+          "acv": 1025.09,
+          "page": 2,
+          "quote": "9  DRY 1/2    1/2 in. drywall - hung, taped, ready for paint         412.00 SF        2.18    35.93   1,025.09      0.00   1,025.09"
+        },
+        {
+          "no": 10,
+          "room": "Kitchen",
+          "coverage": "A",
+          "code": "PNT SP",
+          "description": "Seal/prime then paint the walls (2 coats)",
+          "qty": 486.0,
+          "unit": "SF",
+          "unit_price": 1.07,
+          "tax": 20.8,
+          "rcv": 540.82,
+          "depreciation": 135.21,
+          "acv": 405.61,
+          "page": 2,
+          "quote": "10  PNT SP     Seal/prime then paint the walls (2 coats)              486.00 SF        1.07    20.80     540.82    135.21     405.61"
+        },
+        {
+          "no": 11,
+          "room": "Kitchen",
+          "coverage": "A",
+          "code": "CAB LOW",
+          "description": "Cabinetry - lower (base) units",
+          "qty": 14.0,
+          "unit": "LF",
+          "unit_price": 214.6,
+          "tax": 120.18,
+          "rcv": 3124.58,
+          "depreciation": 624.92,
+          "acv": 2499.66,
+          "page": 2,
+          "quote": "11  CAB LOW    Cabinetry - lower (base) units                          14.00 LF      214.60   120.18   3,124.58    624.92   2,499.66"
+        },
+        {
+          "no": 12,
+          "room": "Kitchen",
+          "coverage": "A",
+          "code": "FCV LAM",
+          "description": "Laminate - simulated wood flooring",
+          "qty": 182.0,
+          "unit": "SF",
+          "unit_price": 4.92,
+          "tax": 35.82,
+          "rcv": 931.26,
+          "depreciation": 186.25,
+          "acv": 745.01,
+          "page": 2,
+          "quote": "12  FCV LAM    Laminate - simulated wood flooring                     182.00 SF        4.92    35.82     931.26    186.25     745.01"
+        },
+        {
+          "no": 13,
+          "room": "Kitchen",
+          "coverage": "A",
+          "code": "PLM DISH",
+          "description": "Dishwasher - Detach & reset",
+          "qty": 1.0,
+          "unit": "EA",
+          "unit_price": 156.3,
+          "tax": 6.25,
+          "rcv": 162.55,
+          "depreciation": 0.0,
+          "acv": 162.55,
+          "page": 2,
+          "quote": "13  PLM DISH   Dishwasher - Detach & reset                              1.00 EA      156.30     6.25     162.55      0.00     162.55"
+        },
+        {
+          "no": 14,
+          "room": "Living Room",
+          "coverage": "A",
+          "code": "DRY 1/2",
+          "description": "1/2 in. drywall - hung, taped, ready for paint",
+          "qty": 296.0,
+          "unit": "SF",
+          "unit_price": 2.18,
+          "tax": 25.81,
+          "rcv": 671.09,
+          "depreciation": 0.0,
+          "acv": 671.09,
+          "page": 3,
+          "quote": "14  DRY 1/2    1/2 in. drywall - hung, taped, ready for paint         296.00 SF        2.18    25.81     671.09      0.00     671.09"
+        },
+        {
+          "no": 15,
+          "room": "Living Room",
+          "coverage": "A",
+          "code": "PNT SP",
+          "description": "Seal/prime then paint the walls (2 coats)",
+          "qty": 538.0,
+          "unit": "SF",
+          "unit_price": 1.07,
+          "tax": 23.03,
+          "rcv": 598.69,
+          "depreciation": 149.67,
+          "acv": 449.02,
+          "page": 3,
+          "quote": "15  PNT SP     Seal/prime then paint the walls (2 coats)              538.00 SF        1.07    23.03     598.69    149.67     449.02"
+        },
+        {
+          "no": 16,
+          "room": "Living Room",
+          "coverage": "A",
+          "code": "FCC CARPET",
+          "description": "Carpet",
+          "qty": 264.0,
+          "unit": "SF",
+          "unit_price": 3.66,
+          "tax": 38.65,
+          "rcv": 1004.89,
+          "depreciation": 351.71,
+          "acv": 653.18,
+          "page": 3,
+          "quote": "16  FCC CARPET Carpet                                                 264.00 SF        3.66    38.65   1,004.89    351.71     653.18"
+        },
+        {
+          "no": 17,
+          "room": "Living Room",
+          "coverage": "A",
+          "code": "FCC CARPET",
+          "description": "Carpet",
+          "qty": 264.0,
+          "unit": "SF",
+          "unit_price": 3.66,
+          "tax": 38.65,
+          "rcv": 1004.89,
+          "depreciation": 351.71,
+          "acv": 653.18,
+          "page": 3,
+          "quote": "17  FCC CARPET Carpet                                                 264.00 SF        3.66    38.65   1,004.89    351.71     653.18"
+        },
+        {
+          "no": 18,
+          "room": "Living Room",
+          "coverage": "A",
+          "code": "FCC PAD",
+          "description": "Carpet pad",
+          "qty": 264.0,
+          "unit": "SF",
+          "unit_price": 0.71,
+          "tax": 7.5,
+          "rcv": 194.94,
+          "depreciation": 68.23,
+          "acv": 126.71,
+          "page": 3,
+          "quote": "18  FCC PAD    Carpet pad                                             264.00 SF        0.71     7.50     194.94     68.23     126.71"
+        },
+        {
+          "no": 19,
+          "room": "Living Room",
+          "coverage": "A",
+          "code": "TRM BASE",
+          "description": "Baseboard - 3 1/4 in.",
+          "qty": 66.0,
+          "unit": "LF",
+          "unit_price": 3.48,
+          "tax": 9.19,
+          "rcv": 238.87,
+          "depreciation": 35.83,
+          "acv": 203.04,
+          "page": 3,
+          "quote": "19  TRM BASE   Baseboard - 3 1/4 in.                                   66.00 LF        3.48     9.19     238.87     35.83     203.04"
+        },
+        {
+          "no": 20,
+          "room": "Living Room",
+          "coverage": "A",
+          "code": "PNT BASE",
+          "description": "Paint baseboard - two coats",
+          "qty": 66.0,
+          "unit": "LF",
+          "unit_price": 1.28,
+          "tax": 3.38,
+          "rcv": 87.86,
+          "depreciation": 21.97,
+          "acv": 65.89,
+          "page": 3,
+          "quote": "20  PNT BASE   Paint baseboard - two coats                             66.00 LF        1.28     3.38      87.86     21.97      65.89"
+        },
+        {
+          "no": 21,
+          "room": "Master Bedroom",
+          "coverage": "A",
+          "code": "DRY CEIL",
+          "description": "1/2 in. drywall - ceiling",
+          "qty": 168.0,
+          "unit": "SF",
+          "unit_price": 2.41,
+          "tax": 16.2,
+          "rcv": 421.08,
+          "depreciation": 0.0,
+          "acv": 421.08,
+          "page": 4,
+          "quote": "21  DRY CEIL   1/2 in. drywall - ceiling                              168.00 SF        2.41    16.20     421.08      0.00     421.08"
+        },
+        {
+          "no": 22,
+          "room": "Master Bedroom",
+          "coverage": "A",
+          "code": "INS BATT",
+          "description": "Batt insulation - 10 in. - R30",
+          "qty": 168.0,
+          "unit": "SF",
+          "unit_price": 1.52,
+          "tax": 10.21,
+          "rcv": 265.57,
+          "depreciation": 0.0,
+          "acv": 265.57,
+          "page": 4,
+          "quote": "22  INS BATT   Batt insulation - 10 in. - R30                         168.00 SF        1.52    10.21     265.57      0.00     265.57"
+        },
+        {
+          "no": 23,
+          "room": "Master Bedroom",
+          "coverage": "A",
+          "code": "PNT CEIL",
+          "description": "Paint the ceiling - two coats",
+          "qty": 168.0,
+          "unit": "SF",
+          "unit_price": 1.11,
+          "tax": 7.46,
+          "rcv": 193.94,
+          "depreciation": 48.49,
+          "acv": 145.45,
+          "page": 4,
+          "quote": "23  PNT CEIL   Paint the ceiling - two coats                          168.00 SF        1.11     7.46     193.94     48.49     145.45"
+        },
+        {
+          "no": 24,
+          "room": "Master Bedroom",
+          "coverage": "A",
+          "code": "FCC CARPET",
+          "description": "Carpet",
+          "qty": 196.0,
+          "unit": "SF",
+          "unit_price": 3.66,
+          "tax": 28.69,
+          "rcv": 746.05,
+          "depreciation": 261.12,
+          "acv": 484.93,
+          "page": 4,
+          "quote": "24  FCC CARPET Carpet                                                 196.00 SF        3.66    28.69     746.05    261.12     484.93"
+        },
+        {
+          "no": 25,
+          "room": "Hallway",
+          "coverage": "A",
+          "code": "PNT SP",
+          "description": "Seal/prime then paint the walls (2 coats)",
+          "qty": 212.0,
+          "unit": "SF",
+          "unit_price": 1.07,
+          "tax": 9.07,
+          "rcv": 235.91,
+          "depreciation": 58.98,
+          "acv": 176.93,
+          "page": 4,
+          "quote": "25  PNT SP     Seal/prime then paint the walls (2 coats)              212.00 SF        1.07     9.07     235.91     58.98     176.93"
+        },
+        {
+          "no": 26,
+          "room": "Hallway",
+          "coverage": "A",
+          "code": "TRM BASE",
+          "description": "Baseboard - 3 1/4 in.",
+          "qty": 38.0,
+          "unit": "LF",
+          "unit_price": 3.48,
+          "tax": 5.29,
+          "rcv": 137.53,
+          "depreciation": 20.63,
+          "acv": 116.9,
+          "page": 4,
+          "quote": "26  TRM BASE   Baseboard - 3 1/4 in.                                   38.00 LF        3.48     5.29     137.53     20.63     116.90"
+        },
+        {
+          "no": 27,
+          "room": "Hallway",
+          "coverage": "A",
+          "code": "ELE SWITCH",
+          "description": "Switch - Detach & reset",
+          "qty": 2.0,
+          "unit": "EA",
+          "unit_price": 18.4,
+          "tax": 1.47,
+          "rcv": 38.27,
+          "depreciation": 0.0,
+          "acv": 38.27,
+          "page": 4,
+          "quote": "27  ELE SWITCH Switch - Detach & reset                                  2.00 EA       18.40     1.47      38.27      0.00      38.27"
+        },
+        {
+          "no": 28,
+          "room": "Fence",
+          "coverage": "B",
+          "code": "FNC WD6",
+          "description": "Wood fence 5 ft - 6 ft high - treated",
+          "qty": 84.0,
+          "unit": "LF",
+          "unit_price": 38.75,
+          "tax": 130.2,
+          "rcv": 3385.2,
+          "depreciation": 1015.56,
+          "acv": 2369.64,
+          "page": 5,
+          "quote": "28  FNC WD6    Wood fence 5 ft - 6 ft high - treated                   84.00 LF       38.75   130.20   3,385.20  1,015.56   2,369.64"
+        },
+        {
+          "no": 29,
+          "room": "Fence",
+          "coverage": "B",
+          "code": "FNC GATE",
+          "description": "Wood gate 5 ft - 6 ft high",
+          "qty": 1.0,
+          "unit": "EA",
+          "unit_price": 412.0,
+          "tax": 16.48,
+          "rcv": 428.48,
+          "depreciation": 128.54,
+          "acv": 299.94,
+          "page": 5,
+          "quote": "29  FNC GATE   Wood gate 5 ft - 6 ft high                               1.00 EA      412.00    16.48     428.48    128.54     299.94"
+        },
+        {
+          "no": 30,
+          "room": "Fence",
+          "coverage": "B",
+          "code": "PNT FNC",
+          "description": "Stain/finish wood fence",
+          "qty": 504.0,
+          "unit": "SF",
+          "unit_price": 0.94,
+          "tax": 18.95,
+          "rcv": 492.71,
+          "depreciation": 123.18,
+          "acv": 369.53,
+          "page": 5,
+          "quote": "30  PNT FNC    Stain/finish wood fence                                504.00 SF        0.94    18.95     492.71    123.18     369.53"
+        }
+      ],
+      "room_totals": [
+        {
+          "room": "Roof",
+          "rcv": 11873.1,
+          "depreciation": 3986.41,
+          "acv": 7886.69,
+          "page": 1,
+          "quote": "Totals: Roof                                                                           11,873.10  3,986.41   7,886.69"
+        },
+        {
+          "room": "Kitchen",
+          "rcv": 6581.27,
+          "depreciation": 946.38,
+          "acv": 5634.89,
+          "page": 2,
+          "quote": "Totals: Kitchen                                                                         6,581.27    946.38   5,634.89"
+        },
+        {
+          "room": "Living Room",
+          "rcv": 3801.23,
+          "depreciation": 979.12,
+          "acv": 2822.11,
+          "page": 3,
+          "quote": "Totals: Living Room                                                                     3,801.23    979.12   2,822.11"
+        },
+        {
+          "room": "Master Bedroom",
+          "rcv": 1626.64,
+          "depreciation": 309.61,
+          "acv": 1317.03,
+          "page": 4,
+          "quote": "Totals: Master Bedroom                                                                  1,626.64    309.61   1,317.03"
+        },
+        {
+          "room": "Hallway",
+          "rcv": 561.71,
+          "depreciation": 79.61,
+          "acv": 482.1,
+          "page": 4,
+          "quote": "Totals: Hallway                                                                           561.71     79.61     482.10"
+        },
+        {
+          "room": "Fence",
+          "rcv": 4306.39,
+          "depreciation": 1267.28,
+          "acv": 3039.11,
+          "page": 5,
+          "quote": "Totals: Fence                                                                           4,306.39  1,267.28   3,039.11"
+        }
+      ],
+      "summary": {
+        "line_item_total": {
+          "value": 27653.83,
+          "page": 6,
+          "quote": "Line Item Total 27,653.83"
+        },
+        "sales_tax": {
+          "value": 1096.51,
+          "page": 6,
+          "quote": "Material Sales Tax 1,096.51"
+        },
+        "overhead": {
+          "value": 2875.03,
+          "page": 6,
+          "quote": "Overhead (10%) 2,875.03"
+        },
+        "profit": {
+          "value": 2875.03,
+          "page": 6,
+          "quote": "Profit (10%) 2,875.03"
+        },
+        "rcv": {
+          "value": 34500.4,
+          "page": 6,
+          "quote": "Replacement Cost Value 34,500.40"
+        },
+        "depreciation": {
+          "value": 7568.41,
+          "page": 6,
+          "quote": "Less Depreciation (7,568.41)"
+        },
+        "acv": {
+          "value": 26931.99,
+          "page": 6,
+          "quote": "Actual Cash Value 26,931.99"
+        },
+        "deductible": {
+          "value": 2500.0,
+          "page": 6,
+          "quote": "Less Deductible (2,500.00)"
+        },
+        "net_claim": {
+          "value": 24431.99,
+          "page": 6,
+          "quote": "Net Claim 24,431.99"
+        }
+      },
+      "claim_no": {
+        "value": "CLM-2026-04417",
+        "page": 1,
+        "quote": "Claim CLM-2026-04417"
+      },
+      "insured": {
+        "value": "Dana Whitfield",
+        "page": 1,
+        "quote": "Insured: Dana Whitfield"
+      },
+      "date_of_loss": {
+        "value": "2026-08-14",
+        "page": 1,
+        "quote": "Date of loss: 08/14/2026"
+      }
+    },
+    "policy": {
+      "policy_no": {
+        "value": "HM-HO3-448812",
+        "page": 1,
+        "quote": "Policy number: HM-HO3-448812"
+      },
+      "policy_start": {
+        "value": "2026-03-01",
+        "page": 1,
+        "quote": "Policy period: 03/01/2026 to 03/01/2027, 12:01 a.m. standard time at the residence premises."
+      },
+      "policy_end": {
+        "value": "2027-03-01",
+        "page": 1,
+        "quote": "Policy period: 03/01/2026 to 03/01/2027, 12:01 a.m. standard time at the residence premises."
+      },
+      "insured": {
+        "value": "Dana Whitfield",
+        "page": 1,
+        "quote": "Named insured: Dana Whitfield"
+      },
+      "property": {
+        "value": "1842 Larkspur Lane, Cedar Bluff, TX 75104",
+        "page": 1,
+        "quote": "Residence premises: 1842 Larkspur Lane, Cedar Bluff, TX 75104"
+      },
+      "coverage_a": {
+        "value": 420000.0,
+        "page": 1,
+        "quote": "Coverage A - Dwelling: $420,000.00"
+      },
+      "coverage_b": {
+        "value": 42000.0,
+        "page": 1,
+        "quote": "Coverage B - Other Structures: $42,000.00"
+      },
+      "coverage_c": {
+        "value": 210000.0,
+        "page": 1,
+        "quote": "Coverage C - Personal Property: $210,000.00"
+      },
+      "coverage_d": {
+        "value": 84000.0,
+        "page": 1,
+        "quote": "Coverage D - Loss of Use: $84,000.00"
+      },
+      "deductible": {
+        "value": 2500.0,
+        "page": 1,
+        "quote": "All perils deductible: $2,500.00 per occurrence."
+      }
+    },
+    "adjuster_report": {
+      "date_of_loss": {
+        "value": "2026-08-14",
+        "page": 1,
+        "quote": "Date of loss: 08/14/2026"
+      },
+      "cause_of_loss": {
+        "value": "wind and wind-driven rain",
+        "page": 1,
+        "quote": "Cause of loss: wind and wind-driven rain."
+      },
+      "date_inspected": {
+        "value": "2026-08-16",
+        "page": 1,
+        "quote": "Date inspected: 08/16/2026"
+      }
+    },
+    "proof_of_loss": {
+      "policy_no": {
+        "value": null,
+        "page": 0,
+        "quote": ""
+      },
+      "claim_no": {
+        "value": null,
+        "page": 0,
+        "quote": ""
+      },
+      "date_of_loss": {
+        "value": null,
+        "page": 0,
+        "quote": ""
+      },
+      "amount_claimed": {
+        "value": null,
+        "page": 0,
+        "quote": ""
+      },
+      "deductible": {
+        "value": null,
+        "page": 0,
+        "quote": ""
+      },
+      "date_signed": {
+        "value": null,
+        "page": 0,
+        "quote": ""
+      },
+      "_unreadable": "Scanned page with no text layer. The offline parser can't read it; live mode reads it with Claude's vision."
+    },
+    "photos": [
+      {
+        "file": "photo_01_roof.jpg",
+        "taken": "2026-08-16",
+        "caption_exif": "Roof - missing and creased shingles, north slope",
+        "room": "Roof",
+        "damage": "Roof - missing and creased shingles, north slope",
+        "how": "EXIF caption and date"
+      },
+      {
+        "file": "photo_02_roof.jpg",
+        "taken": "2026-08-16",
+        "caption_exif": "Roof - torn ridge vent and lifted drip edge",
+        "room": "Roof",
+        "damage": "Roof - torn ridge vent and lifted drip edge",
+        "how": "EXIF caption and date"
+      },
+      {
+        "file": "photo_03_kitchen.jpg",
+        "taken": "2026-08-16",
+        "caption_exif": "Kitchen - water-stained drywall above base cabinets",
+        "room": "Kitchen",
+        "damage": "Kitchen - water-stained drywall above base cabinets",
+        "how": "EXIF caption and date"
+      },
+      {
+        "file": "photo_04_living.jpg",
+        "taken": "2026-07-30",
+        "caption_exif": "Living room - wet carpet and swollen baseboard",
+        "room": "Living Room",
+        "damage": "Living room - wet carpet and swollen baseboard",
+        "how": "EXIF caption and date"
+      },
+      {
+        "file": "photo_05_hallway.jpg",
+        "taken": "2026-08-16",
+        "caption_exif": "Hallway - water marks on lower wall",
+        "room": "Hallway",
+        "damage": "Hallway - water marks on lower wall",
+        "how": "EXIF caption and date"
+      },
+      {
+        "file": "photo_06_fence.jpg",
+        "taken": "2026-08-16",
+        "caption_exif": "Fence - two sections and the gate blown down",
+        "room": "Fence",
+        "damage": "Fence - two sections and the gate blown down",
+        "how": "EXIF caption and date"
+      }
+    ],
+    "payments": [
+      {
+        "row": 2,
+        "date": "2026-09-10",
+        "payee": "Dana Whitfield",
+        "description": "ACV payment, dwelling and other structures, less deductible",
+        "amount": 24431.99
+      },
+      {
+        "row": 3,
+        "date": "2026-09-10",
+        "payee": "Dana Whitfield",
+        "description": "Deductible",
+        "amount": -2500.0
+      },
+      {
+        "row": 4,
+        "date": "2026-09-24",
+        "payee": "Prairie Lakes Credit Union (fictional) & Dana Whitfield",
+        "description": "Mortgagee co-payee check reissue (no change in amount)",
+        "amount": 0.0
+      }
+    ]
+  },
+  "calls": [
+    {
+      "document": "estimate.pdf",
+      "how": "text layer parser",
+      "pages": 6
+    },
+    {
+      "document": "policy.pdf",
+      "how": "text layer parser",
+      "pages": 2
+    },
+    {
+      "document": "adjuster_report.pdf",
+      "how": "text layer parser",
+      "pages": 1
+    },
+    {
+      "document": "proof_of_loss.pdf",
+      "how": "text layer parser",
+      "pages": 1,
+      "note": "no text layer: scanned image"
+    },
+    {
+      "document": "photos/",
+      "how": "EXIF metadata",
+      "files": 6
+    }
+  ],
+  "ran_at": "2026-11-30T11:36:52+00:00"
+}

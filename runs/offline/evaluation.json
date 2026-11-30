@@ -1,0 +1,83 @@
+{
+  "fields": {
+    "total": 360,
+    "correct": 354,
+    "not_read": 6,
+    "wrong": 0,
+    "accuracy": 0.9833,
+    "wrong_list": [],
+    "not_read_list": [
+      "proof_of_loss policy_no",
+      "proof_of_loss claim_no",
+      "proof_of_loss date_of_loss",
+      "proof_of_loss amount_claimed",
+      "proof_of_loss deductible",
+      "proof_of_loss date_signed"
+    ]
+  },
+  "planted": {
+    "total": 7,
+    "caught": 6,
+    "caught_list": [
+      {
+        "id": "P1",
+        "kind": "line_math",
+        "where": "estimate, Kitchen, line 9",
+        "description": "Line total is $91.00 higher than quantity x unit price + tax.",
+        "finding": "F02"
+      },
+      {
+        "id": "P2",
+        "kind": "room_subtotal",
+        "where": "estimate, Hallway subtotal",
+        "description": "Hallway subtotal is $150.00 higher than the sum of its lines.",
+        "finding": "F03"
+      },
+      {
+        "id": "P3",
+        "kind": "duplicate_line",
+        "where": "estimate, Living Room",
+        "description": "The carpet line is listed twice.",
+        "finding": "F04"
+      },
+      {
+        "id": "P4",
+        "kind": "deductible_twice",
+        "where": "payments.csv",
+        "description": "The deductible is taken off the ACV payment and then charged again as its own line.",
+        "finding": "F05"
+      },
+      {
+        "id": "P6",
+        "kind": "missing_photo",
+        "where": "photos/",
+        "description": "Master Bedroom has line items in the estimate but no photo.",
+        "finding": "F06"
+      },
+      {
+        "id": "P7",
+        "kind": "photo_before_loss",
+        "where": "photos/photo_04_living.jpg",
+        "description": "The living room photo is dated 30 Jul 2026, two weeks before the loss.",
+        "finding": "F07"
+      }
+    ],
+    "missed_list": [
+      {
+        "id": "P5",
+        "kind": "date_mismatch",
+        "where": "proof_of_loss.pdf",
+        "description": "The proof of loss gives 08/15/2026 as the date of loss; every other document says 08/14/2026.",
+        "finding": null
+      }
+    ]
+  },
+  "false_alarms": [],
+  "source_check": {
+    "checked": 61,
+    "verified": 61,
+    "not_found": 0,
+    "scanned_unverifiable": 0,
+    "missing": 6
+  }
+}

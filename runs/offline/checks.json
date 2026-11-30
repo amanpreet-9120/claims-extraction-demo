@@ -1,0 +1,133 @@
+{
+  "source_check": {
+    "checked": 61,
+    "verified": 61,
+    "not_found": 0,
+    "scanned_unverifiable": 0,
+    "missing": 6
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "check": "scanned",
+      "severity": "medium",
+      "title": "Scanned proof of loss could not be read",
+      "detail": "Scanned page with no text layer. The offline parser can't read it; live mode reads it with Claude's vision. A person must read it and confirm the date of loss and the amount claimed.",
+      "sources": [
+        {
+          "doc": "proof_of_loss",
+          "page": 1,
+          "quote": ""
+        }
+      ],
+      "needs_person": true
+    },
+    {
+      "id": "F02",
+      "check": "line_math",
+      "severity": "high",
+      "title": "Line 9 doesn't add up (Kitchen)",
+      "detail": "412 SF x $2.18 + tax $35.93 = $934.09, but the estimate says $1,025.09 ($91.00 more).",
+      "sources": [
+        {
+          "doc": "estimate",
+          "page": 2,
+          "quote": "9  DRY 1/2    1/2 in. drywall - hung, taped, ready for paint         412.00 SF        2.18    35.93   1,025.09      0.00   1,025.09"
+        }
+      ],
+      "needs_person": true
+    },
+    {
+      "id": "F03",
+      "check": "room_subtotal",
+      "severity": "high",
+      "title": "Hallway RCV subtotal doesn't match its lines",
+      "detail": "The 3 lines add up to $411.71, the subtotal says $561.71 ($150.00 more).",
+      "sources": [
+        {
+          "doc": "estimate",
+          "page": 4,
+          "quote": "Totals: Hallway                                                                           561.71     79.61     482.10"
+        }
+      ],
+      "needs_person": true
+    },
+    {
+      "id": "F04",
+      "check": "duplicate_line",
+      "severity": "medium",
+      "title": "Possible duplicate: lines 16 and 17 (Living Room)",
+      "detail": "Same item, quantity and price twice: Carpet, 264 SF. If it is a duplicate the estimate is $1,004.89 too high.",
+      "sources": [
+        {
+          "doc": "estimate",
+          "page": 3,
+          "quote": "16  FCC CARPET Carpet                                                 264.00 SF        3.66    38.65   1,004.89    351.71     653.18"
+        },
+        {
+          "doc": "estimate",
+          "page": 3,
+          "quote": "17  FCC CARPET Carpet                                                 264.00 SF        3.66    38.65   1,004.89    351.71     653.18"
+        }
+      ],
+      "needs_person": true
+    },
+    {
+      "id": "F05",
+      "check": "deductible_twice",
+      "severity": "high",
+      "title": "Deductible taken twice in the payments",
+      "detail": "The ACV payment already has the $2,500.00 deductible taken off, and the ledger charges it again as its own line. The insured is underpaid by $2,500.00.",
+      "sources": [
+        {
+          "doc": "payments",
+          "page": 2,
+          "quote": "2026-09-10, ACV payment, dwelling and other structures, less deductible, 24,431.99"
+        },
+        {
+          "doc": "payments",
+          "page": 3,
+          "quote": "2026-09-10, Deductible, -2,500.00"
+        },
+        {
+          "doc": "payments",
+          "page": 4,
+          "quote": "2026-09-24, Mortgagee co-payee check reissue (no change in amount), 0.00"
+        }
+      ],
+      "needs_person": true
+    },
+    {
+      "id": "F06",
+      "check": "missing_photo",
+      "severity": "medium",
+      "title": "No photo of the Master Bedroom",
+      "detail": "The estimate has 4 lines ($1,626.64) for the Master Bedroom but no photo shows it. Carriers usually ask for photo support before paying.",
+      "sources": [
+        {
+          "doc": "estimate",
+          "page": 4,
+          "quote": "21  DRY CEIL   1/2 in. drywall - ceiling                              168.00 SF        2.41    16.20     421.08      0.00     421.08"
+        }
+      ],
+      "needs_person": true
+    },
+    {
+      "id": "F07",
+      "check": "photo_before_loss",
+      "severity": "high",
+      "title": "Photo taken before the loss: photo_04_living.jpg",
+      "detail": "Taken 2026-07-30, but the date of loss is 2026-08-14. It may show damage that was already there.",
+      "sources": [
+        {
+          "doc": "photos",
+          "page": 0,
+          "quote": "photo_04_living.jpg"
+        }
+      ],
+      "needs_person": true
+    }
+  ],
+  "status": "needs_review",
+  "blocking": 7
+}

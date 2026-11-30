@@ -1,0 +1,25 @@
+{
+  "mode": "offline",
+  "how": "Offline: rule-based parser of the PDF text layer (no AI). Scanned pages can't be read in this mode.",
+  "ran_at": "2026-11-30T11:36:52+00:00",
+  "status": "needs_review",
+  "blocking": 7,
+  "findings": 7,
+  "source_check": {
+    "checked": 61,
+    "verified": 61,
+    "not_found": 0,
+    "scanned_unverifiable": 0,
+    "missing": 6
+  },
+  "evaluation": {
+    "accuracy": 0.9833,
+    "correct": 354,
+    "fields": 360,
+    "wrong": 0,
+    "not_read": 6,
+    "planted_caught": 6,
+    "planted_total": 7,
+    "false_alarms": 0
+  }
+}
